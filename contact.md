@@ -4,7 +4,7 @@ title: Get in touch
 permalink: /contact/
 ---
 
-I’m happy to discuss my work, exchange ideas, or talk about potential collaborations.
+I’m happy to discuss my work, exchange ideas, and talk about potential collaborations.
 
 <div class="contact-page">
   <nav class="contact-cards" aria-label="Contact and profile links">

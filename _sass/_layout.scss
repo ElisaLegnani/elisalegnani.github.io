@@ -452,3 +452,15 @@
   color: #827553;
   font-size: 1rem;
 }
+
+@include media-query($on-palm) {
+  .contact-page .contact-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-page .contact-email-column,
+  .contact-page .contact-links-column {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
