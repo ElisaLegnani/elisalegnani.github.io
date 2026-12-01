@@ -95,6 +95,24 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
+@media (max-width: 600px) {
+  .paper-entry {
+    grid-template-columns: minmax(96px, 30%) minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  .paper-entry.paper-entry-no-image { grid-template-columns: minmax(0, 1fr); }
+
+  .paper-entry-image { min-height: 140px; }
+
+  .paper-entry .paper-entry-content h4 { margin-top: 0.15rem; }
+
+  .paper-entry-description { margin: 0.6rem 0 0.75rem; }
+
+  .paper-entry-links { gap: 0.4rem; }
+}
+
 .post-img {
   margin: 0.5rem;
 }

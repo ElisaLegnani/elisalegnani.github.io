@@ -29,7 +29,7 @@ permalink: /cv/
   {% endfor %}
 </div>
 
-## Experience
+## Work experience
 
 {% include cv/timeline.html entries=site.data.cv.experience %}
 
