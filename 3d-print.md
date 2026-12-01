@@ -20,22 +20,7 @@ Our primary customers are R&D groups of industrial companies and universities in
 
 ## Medical 3D printing and research
 
----
-
-#### Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations
-
-<img class="post-img" style="width:200px; float:right; margin-top:-16px;" src="/assets/images/paper_mav.jpg"/>
-
-<span class="small-text">
-E. Legnani, et al.  
-3D Printing and Additive Manufacturing, Aug 2021
-</span>
-
-Manufacturing of realistic 3D cerebrovascular phantoms that replicate brain arteriovenous malformations, intended for use in stereotactic radiosurgery.
-
-<a href="https://www.liebertpub.com/doi/10.1089/3dp.2020.0305" class="button" target="_blank" rel="noopener noreferrer">Paper</a>
-
----
+{% include paper-list.html papers=site.data.3dprint_papers %}
 
 <!-- I developed and tested an **efficient method to create realistic 3D cerebrovascular phantoms** replicating brain arteriovenous malformations for stereotactic radiosurgery.  
 

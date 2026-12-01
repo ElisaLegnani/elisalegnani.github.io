@@ -1,0 +1,14 @@
+{% for paper in include.papers %}
+<article class="paper-entry{% unless paper.image %} paper-entry-no-image{% endunless %}"{% if paper.image %} style="--paper-image-width: {{ paper.image_width | default: 220 }}px"{% endif %}>
+  {% if paper.image %}<img class="paper-entry-image" src="{{ paper.image }}" alt="" />{% endif %}
+  <div class="paper-entry-content">
+    <h4>{{ paper.title }}</h4>
+    <p class="paper-entry-authors">{{ paper.authors }}</p>
+    <p class="paper-entry-publication">{{ paper.publication }}</p>
+    <p class="paper-entry-description">{{ paper.description }}</p>
+    <div class="paper-entry-links">
+      {% for link in paper.links %}<a href="{{ link.url }}" class="button" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endfor %}
+    </div>
+  </div>
+</article>
+{% endfor %}

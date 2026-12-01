@@ -38,6 +38,63 @@
   color: $brand-color;
 }
 
+.paper-entry {
+  display: grid;
+  grid-template-columns: minmax(180px, 30%) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: stretch;
+  padding: 1.1rem;
+  margin-bottom: 1rem;
+  border: 1px solid $border-color-01;
+  border-radius: 12px;
+  background-color: $background-color;
+}
+
+.paper-entry-image {
+  display: block;
+  width: 100%;
+  max-width: var(--paper-image-width, 220px);
+  height: 100%;
+  min-height: 180px;
+  justify-self: center;
+  object-fit: contain;
+}
+
+.paper-entry-content {
+  min-width: 0;
+}
+
+.paper-entry .paper-entry-content h4 { margin: 0.5rem 0 0.3rem; }
+
+.paper-entry-authors,
+.paper-entry-publication {
+  font-size: $small-font-size;
+  line-height: 1.45;
+  color: $brand-color;
+}
+
+.paper-entry-authors {
+  margin: 0;
+}
+
+.paper-entry-publication {
+  margin: 0.15rem 0 0;
+}
+
+.paper-entry-description {
+  margin: 0.75rem 0 1rem;
+}
+
+.paper-entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.paper-entry-no-image {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .post-img {
   margin: 0.5rem;
 }

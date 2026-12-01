@@ -1,0 +1,9 @@
+- title: Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations
+  image: /assets/images/paper_mav.jpg
+  image_width: 200
+  authors: E. Legnani, et al.
+  publication: 3D Printing and Additive Manufacturing, Aug 2021
+  description: Manufacturing of realistic 3D cerebrovascular phantoms that replicate brain arteriovenous malformations, intended for use in stereotactic radiosurgery.
+  links:
+    - label: Paper
+      url: https://www.liebertpub.com/doi/10.1089/3dp.2020.0305
