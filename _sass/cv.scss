@@ -1,0 +1,117 @@
+.cv-page .post-content h2 {
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #827553;
+}
+
+.cv-pdf-button {
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  border-radius: 7px;
+}
+
+.cv-academic-link {
+  margin-top: 0.75rem;
+  color: #858585;
+  //font-size: 0.95rem;
+}
+
+.cv-profile-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+
+  a { display: inline-flex; }
+  img { display: block; }
+}
+
+.cv-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0.25rem 0 1.5rem;
+
+  span {
+    padding: 0.3rem 0.7rem;
+    color: #827553;
+    background: #f7f1e4;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+}
+
+.cv-timeline {
+  margin: 0.25rem 0 1.75rem;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.224fr) 1fr;
+  gap: 1.25rem;
+  padding: 0.9rem 0;
+  // border-bottom: 1px solid #eeeeea;
+
+  &:first-child { padding-top: 0.25rem; }
+  &:last-child { border-bottom: 0; }
+}
+
+.cv-date {
+  color: #827553;
+  //font-weight: 600;
+}
+
+.cv-affiliation {
+  margin-bottom: 0.2rem;
+  color: $text-color;
+  //font-size: 0.95rem;
+}
+
+.cv-role-title {
+  margin-bottom: 0.08rem;
+  color: $heading-color;
+  font-weight: 700;
+}
+
+.cv-detail {
+  margin-top: 0.3rem;
+  color: #858585;
+  font-size: 0.95rem;
+}
+
+.cv-paper {
+  margin: 0.5rem 0;
+}
+
+.cv-paper-link {
+  display: inline;
+}
+
+.cv-paper-meta {
+  font-size: 0.95rem;
+  color: #858585;
+}
+
+.cv-secondary-role { margin-top: 0.65rem; }
+
+.cv-talk {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.224fr) 1fr;
+  gap: 1.25rem;
+  padding: 0.45rem 0;
+}
+
+.cv-talk-title { color: $text-color; }
+.cv-talk-location { color: #858585; }
+
+@media (max-width: 600px) {
+  .cv-entry {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .cv-talk {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+}

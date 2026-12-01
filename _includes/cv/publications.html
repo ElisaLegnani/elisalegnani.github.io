@@ -1,0 +1,8 @@
+<div class="cv-papers">
+  {% for paper in include.entries %}
+  <article class="cv-paper">
+    <a class="cv-paper-link cv-paper-title" href="{{ paper.doi }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>
+    <span class="cv-paper-meta"> — {{ paper.authors }} · {{ paper.journal }} · {{ paper.year }}</span>
+  </article>
+  {% endfor %}
+</div>

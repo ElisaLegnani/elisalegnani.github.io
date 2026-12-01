@@ -1,0 +1,109 @@
+skills:
+  - Python
+  - C/C++
+  - Bash
+  - PyTorch
+  - Bayesian inference
+  - MCMC
+  - Scientific computing
+  - HPC
+  - MPI
+  - Slurm
+  - Git
+  - CI/CD
+  - Docker
+  - SQL
+
+experience:
+  - date: 2022–Present
+    organization: Institut de Física d'Altes Energies
+    #organization_url: https://www.ifae.es/
+    location: Barcelona 🇪🇸
+    roles:
+      - title: Researcher
+        details:
+          - '<span>Projects: <a href="https://www.darkenergysurvey.org/">DES</a>, <a href="https://lsstdesc.org/">LSST DESC</a></span>'
+
+  - date: 2018–2022
+    organization: Direct3D
+    #organization_url: https://www.direct3d.it/
+    location: Milan 🇮🇹
+    roles:
+      - title: Co-founder
+
+education:
+  - date: 2022–2026
+    organization: Universitat Autònoma de Barcelona and Institut de Física d'Altes Energies
+    #organization_url: https://www.ifae.es/
+    location: Barcelona 🇪🇸
+    roles:
+      - title: PhD in Physics
+        details:
+          - 'Thesis: <em>Weak lensing and galaxy clustering cross-correlations in the Dark Energy Survey: from systematics mitigation to precision cosmology</em>'
+
+  - date: 2020–2022
+    organization: University of Milan
+    location: Milan 🇮🇹
+    roles:
+      - title: MSc in Physics
+        details:
+          - 'Thesis: <em>Distinguishing Dark Energy Survey Year 3 lensing source galaxies by physical properties using artificial intelligence for improved intrinsic alignment modelling</em>'
+
+  - date: 2021–2022
+    organization: Ludwig Maximilians University
+    location: Munich 🇩🇪
+    roles:
+      - title: Visiting student
+        details:
+          - '<span>Projects: <a href="https://www.darkenergysurvey.org/">DES</a>, <a href="https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/">ACAI</a></span>'
+      
+  - date: 2016–2022
+    organization: University of Milan
+    location: Milan 🇮🇹
+    roles:
+      - title: BSc in Physics
+        details:
+          - 'Thesis: <em>Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations</em>'
+
+papers:
+  - title: 'Dark Energy Survey Year 6 Results: Magnification Modeling and its Impact on Galaxy Clustering and Galaxy-Galaxy Lensing Cosmology'
+    doi: https://doi.org/10.1103/rpdb-7zyn
+    authors: E. Legnani, et al.
+    journal: Physical Review D
+    year: 2026
+
+  - title: 'Dark Energy Survey Year 3: Blue Shear'
+    doi: https://doi.org/10.1103/wmp3-qc3p
+    authors: J. McCullough, A. Amon, E. Legnani, D. Gruen, et al.
+    journal: Physical Review D
+    year: 2026
+
+  - title: 'The IA Guide: A Breakdown of Intrinsic Alignment Formalisms'
+    doi: https://doi.org/10.21105/astro.2309.08605
+    authors: 'C. Lamman, E. Tsaprazi, J. Shi, N. Šarčević, S. Pyne, E. Legnani, T. Ferreira'
+    journal: The Open Journal of Astrophysics
+    year: 2024
+
+  - title: Additive Fabrication of a Vascular 3D Phantom for Stereotactic Radiosurgery of Arteriovenous Malformations
+    doi: https://doi.org/10.1089/3dp.2020.0305
+    authors: E. Legnani, et al.
+    journal: 3D Printing and Additive Manufacturing
+    year: 2021
+
+talks:
+  - date: 2026
+    organization: Rencontres de Moriond
+    location: La Thuile
+  - date: 2026
+    organization: XI Meeting on Fundamental Cosmology
+    location: Santander
+  - date: 2025
+    organization: Cosmology on the Steep Rise
+    location: Sesto
+  - date: 2024
+    organization: Linking Intrinsic Alignments Across Collaborations
+    location: Center for Astrophysics | Harvard & Smithsonian
+  - date: 2022–2026
+    organization: Dark Energy Survey Collaboration Meetings
+    location: Girona · Princeton University · University of Chicago · University of Portsmouth
+

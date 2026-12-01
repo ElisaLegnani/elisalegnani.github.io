@@ -300,18 +300,16 @@
  * Buttons
  */
 .button {
-  display: inline-block;  /* Makes <a> behave like a button */
-  padding: 2px 4px;
+  display: inline-block;
+  padding: 0.55rem 1rem;
   font-size: 0.8rem;
   color: #fff;
-  background-color: $brand-color-dimmed;
-  border-radius: 3px;
-  border-bottom: 2px solid $brand-color-dark;
-  border-right: 2px solid $brand-color-dark;
-  border-top: 2px solid $brand-color-dimmed;
-  border-left: 2px solid $brand-color-dimmed;
+  background-color: $link-base-color;
+  border: 0;
+  border-radius: 7px;
   cursor: pointer;
-}s
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
 
 .button:link,
 .button:visited {
@@ -320,7 +318,26 @@
 
 .button:hover,
 .button:focus {
+  color: #fff;
   background-color: $link-hover-color;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.16);
+  transform: translateY(-2px);
+}
+
+.button:focus-visible {
+  outline: 2px solid $link-hover-color;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+
+  .button:hover,
+  .button:focus {
+    transform: none;
+  }
 }
 
 
@@ -362,3 +379,76 @@
   .toc-entry.toc-h6 {
     display: none;
   }
+
+.contact-page .contact-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.contact-page .contact-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  width: 100%;
+  max-width: 260px;
+  box-sizing: border-box;
+  justify-self: start;
+  border: 1px solid $border-color-01;
+  border-radius: 8px;
+  color: $text-color;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: $link-hover-color;
+    background-color: $background-color;
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $link-hover-color;
+    outline-offset: 3px;
+  }
+}
+
+.contact-page .contact-card-icon {
+  width: 1.4em;
+  color: $brand-color-dimmed;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.contact-page .contact-card-arrow {
+  margin-left: auto;
+  color: $brand-color-dimmed;
+}
+
+.contact-page .contact-email-column {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.contact-page .contact-email-column h2 {
+  margin: 0 0 12px;
+  color: #827553;
+  font-size: 1rem;
+}
+
+.contact-page .contact-links-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.contact-page .contact-links-column h2 {
+  margin: 0;
+  color: #827553;
+  font-size: 1rem;
+}

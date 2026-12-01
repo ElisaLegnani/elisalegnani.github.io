@@ -1,0 +1,10 @@
+<div class="cv-timeline">
+  {% for talk in include.entries %}
+  <div class="cv-talk">
+    <div class="cv-date">{{ talk.date }}</div>
+    <div>
+      <span class="cv-talk-title">{{ talk.organization }}</span>{% if talk.location %}<span class="cv-talk-location">, {{ talk.location }}</span>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>

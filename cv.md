@@ -9,51 +9,52 @@ permalink: /cv/
 
 <br>-->
 
-View my CVs:
-- [Professional CV][CV] – Overview of my career and experience.  
-- [Extended Academic CV][AcademicCV] – Detailed record of my research, publications, and academic contributions. 
+<a href="https://drive.google.com/file/d/1K_8252ioE7FwNUv3T8bQurEeUEWPF-Zo/view?usp=drive_link" class="button cv-pdf-button" target="_blank" rel="noopener noreferrer">View PDF →</a>
 
-You can also find my contact details and a short summary below.
+<p class="cv-academic-link">Looking for more detail? <a href="https://drive.google.com/file/d/1QuMkz3zYP2imwqfHXvPv6iHM-Nu-IX2I/view?usp=sharing" target="_blank" rel="noopener noreferrer">View my extended academic CV</a>.</p>
 
-## Contact me
+<!--* ## Contact me
 
 <i class="fa-solid fa-map-pin" style="color:#818181+lighten(11%);"></i> Institut de Física d’Altes Energies (IFAE)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Campus UAB, Facultat Ciencies Nord  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 08193 Bellaterra (Barcelona), Spain 🇪🇸
 
-<i class="fa-solid fa-envelope" style="color:#818181+lighten(11%);"></i> [elegnani@ifae.es][email]
+<i class="fa-solid fa-envelope" style="color:#818181+lighten(11%);"></i> [elegnani@ifae.es][email]-->
 
-## Work Experience
+## Skills
 
-- 2022–Present | **Institut de Física d'Altes Energies** ([IFAE]), Barcelona 🇪🇸  
-  Position: Researcher  
-  Projects: [DES], [LSST DESC][LSST] 
+<div class="cv-skills">
+  {% for skill in site.data.cv.skills %}
+  <span>{{ skill }}</span>
+  {% endfor %}
+</div>
 
-- 2018–2022 | **[Direct3D]**, Milan 🇮🇹  
-  Position: Co-founder  
+## Experience
+
+{% include cv/timeline.html entries=site.data.cv.experience %}
 
 ## Education
 
-- 2022–2026 | **Institut de Física d'Altes Energies** ([IFAE]), Barcelona 🇪🇸  
-  Degree: PhD in Physics  
-  Thesis: *Weak lensing and galaxy clustering cross-correlations in the Dark Energy Survey:from systematics mitigation to precision cosmology*  
+{% include cv/timeline.html entries=site.data.cv.education %}
 
-- 2021–2022 | **Ludwig Maximilians University**, Munich 🇩🇪  
-  Award: Thesis Abroad scholarship  
-  Projects: [DES], [ACAI]
+## Publications
 
-- 2016–2022 | **University of Milan**, Milan 🇮🇹  
-  Degree: MSc in Physics  
-  Thesis: *Distinguishing Dark Energy Survey Year 3 lensing source galaxies by physical properties using artificial intelligence for improved intrinsic alignment modelling*  
+<div class="cv-profile-links">
+  <span>Full list:</span>
+  <a href="https://orcid.org/0000-0001-7079-3796" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/ORCID-0000--0001--7079--3796-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID iD 0000-0001-7079-3796">
+  </a>
+  <a href="https://scholar.google.com/citations?hl=en&user=_tSuMA4AAAAJ" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar profile search for Elisa Legnani">
+  </a>
+  <a href="https://scixplorer.org/search?ads_compat=1&fromADS=True&p=1&q=author%3A%22elisa+legnani%22&sort=date+desc&d=astrophysics" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/NASA%20ADS-Publications-1f4e79?style=flat" alt="NASA ADS publications by Elisa Legnani">
+  </a>
+</div>
 
-  Degree: BSc in Physics  
-  Thesis: *Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations*
+{% include cv/publications.html entries=site.data.cv.papers %}
 
-[CV]: https://drive.google.com/file/d/1K_8252ioE7FwNUv3T8bQurEeUEWPF-Zo/view?usp=drive_link
-[AcademicCV]: https://drive.google.com/file/d/1QuMkz3zYP2imwqfHXvPv6iHM-Nu-IX2I/view?usp=sharing
-[DES]: https://www.darkenergysurvey.org/
-[ACAI]: https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/
-[IFAE]: https://www.ifae.es/
-[LSST]: https://lsstdesc.org/
-[email]: mailto:elegnani97@gmail.com
-[Direct3D]: https://www.direct3d.it/
+
+## Selected talks
+
+{% include cv/talks.html entries=site.data.cv.talks %}

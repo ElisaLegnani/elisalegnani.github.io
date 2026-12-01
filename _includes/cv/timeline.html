@@ -1,0 +1,20 @@
+<div class="cv-timeline">
+  {% for entry in include.entries %}
+  <article class="cv-entry">
+    <div class="cv-date">{{ entry.date }}</div>
+    <div class="cv-entry-content">
+      {% for role in entry.roles %}
+      <div class="cv-role{% unless forloop.first %} cv-secondary-role{% endunless %}">
+        <div class="cv-role-title">{{ role.title }}</div>
+        {% if forloop.first %}
+        <div class="cv-affiliation">{% if entry.organization_url %}<a href="{{ entry.organization_url }}">{{ entry.organization }}</a>{% else %}{{ entry.organization }}{% endif %}, {{ entry.location }}</div>
+        {% endif %}
+        {% for detail in role.details %}
+        <div class="cv-detail">{{ detail }}</div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
