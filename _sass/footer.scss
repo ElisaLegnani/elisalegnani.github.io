@@ -4,7 +4,7 @@
 .site-footer {
   padding-top: 12px;
   padding-bottom: 24px;
-  //border-top: 1px solid $border-color-01;
+  text-align: center;
 }
 
 .contact-list {
@@ -12,12 +12,12 @@
   padding: 0;
   margin: 0;
   display: flex;
-  justify-content: center; /* center icons horizontally */
-  gap: 16px; /* spacing between icons */
+  justify-content: center;
+  gap: 16px;
 }
 
 .contact-list li {
-  display: inline-block; /* ensure li is inline */
+  display: inline-block;
 }
 
 .contact-list a {
@@ -36,7 +36,7 @@
 }
 
 .footer-text p {
-  margin: 16px 0 0 0;
+  margin: 16px 0 0;
   font-size: $small-font-size;
   color: $brand-color-dimmed;
 }
