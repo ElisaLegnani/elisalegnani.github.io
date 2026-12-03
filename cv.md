@@ -4,22 +4,7 @@ title: Curriculum Vitae
 permalink: /cv/
 ---
 
-<!--* Table of Contents
-{:toc}
-
-<br>-->
-
-<a href="https://drive.google.com/file/d/1K_8252ioE7FwNUv3T8bQurEeUEWPF-Zo/view?usp=drive_link" class="button cv-pdf-button" target="_blank" rel="noopener noreferrer">View PDF →</a>
-
-<p class="cv-academic-link">Looking for more detail? <a href="https://drive.google.com/file/d/1QuMkz3zYP2imwqfHXvPv6iHM-Nu-IX2I/view?usp=sharing" target="_blank" rel="noopener noreferrer">View my extended academic CV</a>.</p>
-
-<!--* ## Contact me
-
-<i class="fa-solid fa-map-pin" style="color:#818181+lighten(11%);"></i> Institut de Física d’Altes Energies (IFAE)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Campus UAB, Facultat Ciencies Nord  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 08193 Bellaterra (Barcelona), Spain 🇪🇸
-
-<i class="fa-solid fa-envelope" style="color:#818181+lighten(11%);"></i> [elegnani@ifae.es][email]-->
+<a href="https://drive.google.com/file/d/1lGkTu8-0qMIZlcMdOxEq4aDFdF33IFHC/view?usp=drive_link" class="button cv-pdf-button" target="_blank" rel="noopener noreferrer">View PDF →</a>
 
 ## Skills
 

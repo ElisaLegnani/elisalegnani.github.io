@@ -2,17 +2,16 @@ skills:
   - Python
   - C/C++
   - Bash
+  - SQL
   - PyTorch
   - Bayesian inference
-  - MCMC
+  - Sampling methods
   - Scientific computing
-  - HPC
-  - MPI
-  - Slurm
+  - High-Performance Computing 
+  - Parallel computing
   - Git
   - CI/CD
   - Docker
-  - SQL
 
 experience:
   - date: 2022–Present
@@ -22,7 +21,7 @@ experience:
     roles:
       - title: Researcher
         details:
-          - '<span>Projects: <a href="https://www.darkenergysurvey.org/">DES</a>, <a href="https://lsstdesc.org/">LSST DESC</a></span>'
+          - '<span>Statistical modelling, machine learning and large-scale data analysis for observational cosmology within the Dark Energy Survey (<a href="https://www.darkenergysurvey.org/">DES</a>) collaboration</span>' 
 
   - date: 2018–2022
     organization: Direct3D
@@ -30,6 +29,7 @@ experience:
     location: Milan 🇮🇹
     roles:
       - title: Co-founder
+      - details: 'Co-founded a startup developing, manufacturing and commercialising a pellet extruder for 3D printing'
 
 education:
   - date: 2022–2026
@@ -39,6 +39,7 @@ education:
     roles:
       - title: PhD in Physics
         details:
+          - 'Focus: Cosmology, Astrophysics, Statistics, Computer Science'
           - 'Thesis: <em>Weak lensing and galaxy clustering cross-correlations in the Dark Energy Survey: from systematics mitigation to precision cosmology</em>'
 
   - date: 2020–2022
@@ -47,6 +48,7 @@ education:
     roles:
       - title: MSc in Physics
         details:
+          - 'Focus: Astrophysics, Statistics, Computer Science, Environmental Physics'
           - 'Thesis: <em>Distinguishing Dark Energy Survey Year 3 lensing source galaxies by physical properties using artificial intelligence for improved intrinsic alignment modelling</em>'
 
   - date: 2021–2022
@@ -55,7 +57,7 @@ education:
     roles:
       - title: Visiting student
         details:
-          - '<span>Projects: <a href="https://www.darkenergysurvey.org/">DES</a>, <a href="https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/">ACAI</a></span>'
+          - '<span>Collaboration with the <a href="https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/">Astrophysics, Cosmology, and AI</a></span> group'
       
   - date: 2016–2022
     organization: University of Milan
@@ -63,9 +65,16 @@ education:
     roles:
       - title: BSc in Physics
         details:
+          - 'Focus: Astrophysics, Statistics, Computer Science, Environmental Physics'
           - 'Thesis: <em>Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations</em>'
 
 papers:
+  - title: 'Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing'
+    doi: https://doi.org/10.1103/nnlj-gyr2
+    authors: DES Collaboration (incl. E. Legnani)
+    journal: Physical Review D
+    year: 2026
+
   - title: 'Dark Energy Survey Year 6 Results: Magnification Modeling and its Impact on Galaxy Clustering and Galaxy-Galaxy Lensing Cosmology'
     doi: https://doi.org/10.1103/rpdb-7zyn
     authors: E. Legnani, et al.
