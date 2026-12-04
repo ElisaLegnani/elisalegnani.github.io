@@ -57,7 +57,7 @@ education:
     roles:
       - title: Visiting student
         details:
-          - '<span>Collaboration with the <a href="https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/">Astrophysics, Cosmology, and AI</a></span> group'
+          - '<span>Funded research stay in the <a href="https://www.physik.lmu.de/observatory/en/research/cosmology/acai-group/">Astrophysics, Cosmology, and AI</a></span> group for Master thesis'
       
   - date: 2016–2022
     organization: University of Milan
@@ -65,7 +65,6 @@ education:
     roles:
       - title: BSc in Physics
         details:
-          - 'Focus: Astrophysics, Statistics, Computer Science, Environmental Physics'
           - 'Thesis: <em>Additive fabrication of a vascular 3D phantom for stereotactic radiosurgery of arteriovenous malformations</em>'
 
 papers:
