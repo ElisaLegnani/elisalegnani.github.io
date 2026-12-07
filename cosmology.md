@@ -9,9 +9,16 @@ permalink: /cosmology/
 
 <br>-->
 
-I am involved in the **weak lensing** analyses effort of the Dark Energy Survey ([DES]), the leading lensing experiment to date. DES has completed a six-year observing program, covering about one quarter of the southern sky and imaging over 200 million galaxies in five broadband filters. By observing how light from distant galaxies gets slightly distorted by intervening massive structures, we can map the matter distribution of our Universe and study its geometry and evolution over time. To distinguish between different models of our Universe, we need very accurate measurements, which requires carefully addressing various systematic effects. My work focuses on exploring and mitigating some of these effects, such as **intrinsic alignments** and **magnification**.
+<section class="cosmology-intro" data-cosmology-lens>
+  <canvas class="cosmology-lens-canvas" aria-hidden="true"></canvas>
+  <div class="cosmology-intro-copy">
+    <p>I am involved in the <strong>weak lensing</strong> analyses effort of the <strong>Dark Energy Survey</strong> (<a href="https://www.darkenergysurvey.org/">DES</a>), the leading lensing experiment to date. DES has completed a six-year observing program, covering about one quarter of the southern sky and imaging over 200 million galaxies in five broadband filters. By observing how light from distant galaxies gets slightly distorted by intervening massive structures, we can map the matter distribution of our Universe and study its geometry and evolution over time. To distinguish between different models of our Universe, we need very accurate measurements, which requires carefully addressing various systematic effects. My work focuses on exploring and mitigating some of these effects, such as <strong>intrinsic alignments</strong> and <strong>magnification</strong>.</p>
 
-I am also working on the preparation of one of the most ambitious high-precision full-sky galaxy surveys of this decade, the Legacy Survey of Space and Time ([LSST]), which will provide a sample of over 3 billion galaxies for lensing studies and unprecedented precision in constraining the cosmological model.
+    <p>I am also working on the preparation of one of the most ambitious high-precision full-sky galaxy surveys of this decade, the Legacy Survey of Space and Time (<a href="https://lsstdesc.org/">LSST</a>), which will provide a sample of over 3 billion galaxies for lensing studies and unprecedented precision in constraining the cosmological model.</p>
+  </div>
+  <p class="cosmology-lens-caption">Move your pointer to see a simple illustration of weak lensing: a massive structure shears the shapes of backgroud galaxies.</p>
+</section>
+<script src="{{ '/assets/js/cosmology-lens.js' | relative_url }}" defer></script>
 
 
 ## Publications

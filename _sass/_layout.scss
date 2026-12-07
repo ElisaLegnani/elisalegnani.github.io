@@ -6,6 +6,59 @@
   flex: 1 0 auto;
 }
 
+.cosmology-intro {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  box-sizing: border-box;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw) 2rem;
+  padding: 0 clamp(1.25rem, 4vw, 2.5rem) clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.cosmology-lens-canvas {
+  position: absolute;
+  z-index: -1;
+  top: -$spacing-unit;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% + #{$spacing-unit});
+}
+
+.cosmology-intro-copy {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: radial-gradient(ellipse, rgba(255, 255, 255, 0.8) 45%, rgba(255, 255, 255, 0) 100%);
+  color: #30343a;
+}
+
+.cosmology-intro-copy p:last-child { margin-bottom: 0; }
+
+.cosmology-lens-caption {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.5rem auto 0;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid rgba(120, 128, 138, 0.2);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  color: #62676d;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+
+  .cosmology-lens-caption {
+    margin-top: 8rem;
+  }
+}
+
 .post-list {
   margin-left: 0;
   list-style: none;

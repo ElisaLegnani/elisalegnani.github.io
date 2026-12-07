@@ -55,8 +55,14 @@
     color: $text-color;
     margin-left: $spacing-unit * 0.5;
 
-    &:hover {
+    &[href="/cosmology/"],
+    &[href="/3d-print/"],
+    &[href="/coding/"] {
       color: $link-hover-color;
+    }
+
+    &:hover {
+      color: $link-base-color;
       text-decoration: none;
     }
   }
