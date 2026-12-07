@@ -23,7 +23,7 @@
 .site-title {
   margin: 0;
   font-weight: 300;
-  font-size: 1.625rem;
+  font-size: calc(1.625rem - var(--header-shrink, 0rem));
   color: $site-title-color;
 
   &:visited {
@@ -33,10 +33,6 @@
   &:hover {
     color: $link-hover-color;
     text-decoration: none;
-  }
-
-  &.scrolled {
-    font-size: 1.3rem;
   }
 
   @include media-query($on-palm) {

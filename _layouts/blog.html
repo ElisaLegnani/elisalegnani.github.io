@@ -28,15 +28,16 @@ layout: base
               {{ post.title | escape }}
             </a>
           </h3>
+          <span class="post-meta coding-post-meta">{{ post.date | date: date_format }}</span>
         </div>
         <div class="coding-post-details">
           <div class="coding-post-copy">
-            <span class="post-meta coding-post-meta">{{ post.date | date: date_format }}</span>
             {% if post.description %}
               <p class="coding-post-description">{{ post.description | escape }}</p>
             {% elsif site.minima.show_excerpts %}
               {{ post.excerpt }}
             {% endif %}
+            <a class="coding-post-read-more" href="{{ post.url | relative_url }}">Read more →</a>
           </div>
           {% if post.image %}
             <a class="coding-post-image" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title | escape }}">

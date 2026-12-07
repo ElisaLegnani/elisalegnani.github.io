@@ -6,9 +6,9 @@
     <p class="paper-entry-authors">{{ paper.authors }}</p>
     <p class="paper-entry-publication">{{ paper.publication }}</p>
     <p class="paper-entry-description">{{ paper.description }}</p>
-    <div class="paper-entry-links">
-      {% for link in paper.links %}<a href="{{ link.url }}" class="button" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endfor %}
-    </div>
+  </div>
+  <div class="paper-entry-links">
+    {% for link in paper.links %}<a href="{{ link.url }}" class="button" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endfor %}
   </div>
 </article>
 {% endfor %}

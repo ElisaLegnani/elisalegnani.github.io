@@ -5,9 +5,11 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!header || !title) return;
 
   const updateHeader = () => {
-    const isScrolled = window.scrollY > 50;
+    const scrollY = window.scrollY;
+    const isScrolled = scrollY > 50;
     header.classList.toggle("scrolled", isScrolled);
-    title.classList.toggle("scrolled", isScrolled);
+    const shrink = Math.min(scrollY / 50, 1) * 0.325;
+    title.style.setProperty("--header-shrink", `${shrink}rem`);
   };
 
   window.addEventListener("scroll", updateHeader, { passive: true });
