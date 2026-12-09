@@ -82,13 +82,19 @@
     });
   }
 
-  section.addEventListener('pointermove', (event) => {
+  function setPointer(event) {
     const bounds = section.getBoundingClientRect();
     pointer = { x: event.clientX - bounds.left, y: event.clientY - bounds.top };
     draw();
-  });
+  }
 
-  section.addEventListener('pointerleave', () => {
+  // pointerdown makes a tap on touch screens show the lensing effect immediately.
+  section.addEventListener('pointerdown', setPointer);
+  section.addEventListener('pointermove', setPointer);
+
+  section.addEventListener('pointerleave', (event) => {
+    // Keep the last touch position visible after a tap; mouse hover resets on exit.
+    if (event.pointerType === 'touch') return;
     pointer = null;
     draw();
   });

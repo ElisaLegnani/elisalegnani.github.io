@@ -10,6 +10,7 @@
   position: relative;
   isolation: isolate;
   overflow: visible;
+  touch-action: pan-y;
   box-sizing: border-box;
   width: 100vw;
   margin: 0 calc(50% - 50vw) 2rem;
